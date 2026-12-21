@@ -1,0 +1,6 @@
+---
+config:
+commit:
+metrics:
+verdict:
+---
